@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.dt:DecisionTable xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.dt="http://ilog.rules.studio/model/dt.ecore">
+  <name>big blue premium cabin</name>
+  <uuid>3d75d26f-bb66-4b3b-ad9b-d7addd288ad4</uuid>
+  <locale>en_US</locale>
+  <definition>
+<DT Version="7.0" xmlns="http://schemas.ilog.com/Rules/7.0/DecisionTable">
+  <Body>
+    <Properties>
+      <Property Name="Check.Gap" Type="xs:boolean"><![CDATA[false]]></Property>
+    </Properties>
+    <Structure>
+      <ConditionDefinitions>
+        <ConditionDefinition Id="C0">
+          <ExpressionDefinition>
+            <Text><![CDATA[the cabin of itinerary is <a cabin type>]]></Text>
+          </ExpressionDefinition>
+        </ConditionDefinition>
+        <ConditionDefinition Id="C1">
+          <ExpressionDefinition>
+            <Text><![CDATA[the zone of itinerary is <a zone type>]]></Text>
+          </ExpressionDefinition>
+        </ConditionDefinition>
+      </ConditionDefinitions>
+      <ActionDefinitions>
+        <ActionDefinition Id="A0">
+          <ExpressionDefinition>
+            <Text><![CDATA[add access to options where: - the access type is <an access type> , - the number of guests is <a number>]]></Text>
+          </ExpressionDefinition>
+        </ActionDefinition>
+      </ActionDefinitions>
+    </Structure>
+    <Contents>
+      <Partition DefId="C0">
+        <Condition>
+          <Expression>
+            <Text><![CDATA[<an object> is <an object>]]></Text>
+            <Param><![CDATA[BusinessClass]]></Param>
+          </Expression>
+          <Partition DefId="C1">
+            <Condition>
+              <Expression>
+                <Param><![CDATA[International]]></Param>
+              </Expression>
+              <ActionSet>
+                <Action DefId="A0">
+                  <Expression>
+                    <Param><![CDATA[PremiumCabin]]></Param>
+                    <Param><![CDATA[0]]></Param>
+                  </Expression>
+                </Action>
+              </ActionSet>
+            </Condition>
+          </Partition>
+        </Condition>
+        <Condition>
+          <Expression>
+            <Param><![CDATA[FirstClass]]></Param>
+          </Expression>
+          <Partition DefId="C1">
+            <Condition>
+              <Expression>
+                <Text><![CDATA[<an object> is one of <objects>]]></Text>
+                <Param><![CDATA[{ Hawai,International,Transcontinental }]]></Param>
+              </Expression>
+              <ActionSet>
+                <Action DefId="A0">
+                  <Expression>
+                    <Param><![CDATA[PremiumCabin]]></Param>
+                    <Param><![CDATA[0]]></Param>
+                  </Expression>
+                </Action>
+              </ActionSet>
+            </Condition>
+          </Partition>
+        </Condition>
+      </Partition>
+    </Contents>
+  </Body>
+  <Resources DefaultLocale="en_US">
+    <ResourceSet Locale="en_US">
+      <Data Name="Definitions(A0)#HeaderText"><![CDATA[Access]]></Data>
+      <Data Name="Definitions(A0)#Width"><![CDATA[1005]]></Data>
+      <Data Name="Definitions(A0)[0]#HeaderText"><![CDATA[Access Type]]></Data>
+      <Data Name="Definitions(A0)[1]#HeaderText"><![CDATA[Number of Guests]]></Data>
+      <Data Name="Definitions(C0)#HeaderText"><![CDATA[Cabin]]></Data>
+      <Data Name="Definitions(C0)#Width"><![CDATA[418]]></Data>
+      <Data Name="Definitions(C1)#HeaderText"><![CDATA[Zone]]></Data>
+      <Data Name="Definitions(C1)#Width"><![CDATA[317]]></Data>
+    </ResourceSet>
+  </Resources>
+</DT>
+</definition>
+</ilog.rules.studio.model.dt:DecisionTable>

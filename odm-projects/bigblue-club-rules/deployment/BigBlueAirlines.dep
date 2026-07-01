@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Deployment xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" ruleAppName="BigBlueAirlines" managingXom="true">
+  <eAnnotations source="ilog.rules.custom_properties">
+    <details key="Dep_Groups" value="rtsAdministrator,rtsConfigManager"/>
+    <details key="Dep_SnapshotCreationKind" value="ALWAYS"/>
+  </eAnnotations>
+  <name>BigBlueAirlines</name>
+  <uuid>e60845f7-2815-4b6b-9661-a2261b005ee9</uuid>
+  <targets label="Decision Service Execution"/>
+  <operations operationName="BigBlueClubAccess">
+    <operation href="BigBlueClubAccess.dop#fc89ae81-b8b7-412b-aacf-737a8d040259"/>
+    <properties key="ruleset.version">
+      <value><![CDATA[1.0]]></value>
+    </properties>
+    <properties key="com.ibm.rules.engine.bytecode.generation">
+      <value><![CDATA[true]]></value>
+    </properties>
+    <properties key="ruleset.trace.enabled">
+      <value><![CDATA[false]]></value>
+    </properties>
+    <properties key="agent.enabled">
+      <value><![CDATA[true]]></value>
+    </properties>
+    <properties key="agent.name">
+      <value><![CDATA[big blue lounge access]]></value>
+    </properties>
+    <properties key="ruleset.debug.enabled">
+      <value><![CDATA[false]]></value>
+    </properties>
+    <properties key="ruleset.status">
+      <value><![CDATA[enabled]]></value>
+    </properties>
+    <properties key="agent.description">
+      <value><![CDATA[Assess whether a passenger has access to a Big Blue lounge and with how many guests. It takes as parameter a Customer with the following attributes: -  is active military: a boolean, - is a big blue bank credit card holder: a boolean, is a Big Blue club member: a boolean, loyalty status on Big Blue: one of None, Silver, Gold, Platinum, Iridium. It also takes as parameter an Itinerary, with the following attributes: - a zone: one of Domestic, Transcontinental, Hawai, International. - a cabin class: one of Economy, BusinessClass, FirstClass.]]></value>
+    </properties>
+  </operations>
+  <versionPolicies label="Increment minor version numbers" ruleset="INCREMENT_MINOR" recurrent="true">
+    <description><![CDATA[Updates the minor version for each ruleset. Makes the new version available but retains previous versions.]]></description>
+  </versionPolicies>
+  <versionPolicies label="Use the base version numbers" default="true" recurrent="true">
+    <description><![CDATA[Uses the numbers provided in the deployment configuration. Replaces the latest version of each ruleset with this release. Used for hot fixes or development.]]></description>
+  </versionPolicies>
+  <versionPolicies label="The user can define the version numbers" ruleset="MANUAL" recurrent="true">
+    <description><![CDATA[Allows you to enter your own version numbers. Used for hot fixes or updates to an earlier release.]]></description>
+  </versionPolicies>
+</com.ibm.rules.studio.model.decisionservice:Deployment>

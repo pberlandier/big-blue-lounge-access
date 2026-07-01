@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.base:VariableSet xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.base="http://ilog.rules.studio/model/base.ecore">
+  <name>variables</name>
+  <uuid>b32a050e-42be-4090-b405-c8c978c226b3</uuid>
+  <variables name="options" type="com.bigblue.club.Options" initialValue="new com.bigblue.club.Options()" verbalization="options"/>
+</ilog.rules.studio.model.base:VariableSet>

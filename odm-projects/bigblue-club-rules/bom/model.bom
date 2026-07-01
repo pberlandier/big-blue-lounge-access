@@ -1,0 +1,116 @@
+
+property loadGetterSetterAsProperties "true"
+property origin "xom:/bigblue-club-rules//bigblue-club-xom"
+property uuid "21035d67-6266-43f1-b1d9-1ee4290436d9"
+package com.bigblue.club;
+
+
+public class Access
+        extends java.lang.Comparable
+{
+    public com.bigblue.club.types.AccessType accessType;
+    public int numberOfGuests;
+    public int rank;
+    public Access();
+    public int compareTo(com.bigblue.club.Access arg);
+    public void setPartialRank(int arg1, int arg2);
+}
+
+public class Customer
+{
+    public boolean activeMilitary;
+    public boolean bigBlueBankCreditCardHolder;
+    public boolean clubMember;
+    public com.bigblue.club.types.ClubMemberType clubMemberType;
+    public boolean deepBlueSkyMember;
+    public com.bigblue.club.types.LoyaltyStatusType status;
+    public Customer();
+}
+
+public class Itinerary
+{
+    public com.bigblue.club.types.CabinType cabin;
+    public com.bigblue.club.types.ZoneType zone;
+    public Itinerary();
+}
+
+public class Options
+{
+    public java.util.List accesses domain 0,* class com.bigblue.club.Access;
+    public readonly com.bigblue.club.Access bestAccess;
+    public Options();
+    public void addAccess(com.bigblue.club.types.AccessType arg1, int arg2);
+}
+
+package com.bigblue.club.types;
+
+
+public final class AccessType
+        extends java.lang.Enum
+{
+    domain {static BigBlueClubMember, static Military, static DeepBlueSky, static PremiumCabin}
+    public static final readonly com.bigblue.club.types.AccessType BigBlueClubMember;
+    public static final readonly com.bigblue.club.types.AccessType DeepBlueSky;
+    public static final readonly com.bigblue.club.types.AccessType Military;
+    public static final readonly com.bigblue.club.types.AccessType PremiumCabin;
+    public static com.bigblue.club.types.AccessType valueOf(string arg);
+    public static com.bigblue.club.types.AccessType[] values();
+}
+
+public final class CabinType
+        extends java.lang.Enum
+{
+    domain {static Economy, static BusinessClass, static FirstClass}
+    public static final readonly com.bigblue.club.types.CabinType BusinessClass;
+    public static final readonly com.bigblue.club.types.CabinType Economy;
+    public static final readonly com.bigblue.club.types.CabinType FirstClass;
+    public static com.bigblue.club.types.CabinType valueOf(string arg);
+    public static com.bigblue.club.types.CabinType[] values();
+}
+
+public final class ClubMemberType
+        extends java.lang.Enum
+{
+    domain {static BigBlueClubStandardMember, static BigBlueClubPrimeMember}
+    public static final readonly com.bigblue.club.types.ClubMemberType BigBlueClubPrimeMember;
+    public static final readonly com.bigblue.club.types.ClubMemberType BigBlueClubStandardMember;
+    public static com.bigblue.club.types.ClubMemberType valueOf(string arg);
+    public static com.bigblue.club.types.ClubMemberType[] values();
+}
+
+public final class ItineraryPointType
+        extends java.lang.Enum
+{
+    domain {static Departure, static Arrival, static Connection}
+    public static final readonly com.bigblue.club.types.ItineraryPointType Arrival;
+    public static final readonly com.bigblue.club.types.ItineraryPointType Connection;
+    public static final readonly com.bigblue.club.types.ItineraryPointType Departure;
+    public static com.bigblue.club.types.ItineraryPointType valueOf(string arg);
+    public static com.bigblue.club.types.ItineraryPointType[] values();
+}
+
+public final class LoyaltyStatusType
+        extends java.lang.Enum
+{
+    domain {static None, static Silver, static Gold, static Platinum, static Iridium}
+    public static final readonly com.bigblue.club.types.LoyaltyStatusType Gold;
+    public static final readonly com.bigblue.club.types.LoyaltyStatusType Iridium;
+    public static final readonly com.bigblue.club.types.LoyaltyStatusType None;
+    public static final readonly com.bigblue.club.types.LoyaltyStatusType Platinum;
+    public static final readonly com.bigblue.club.types.LoyaltyStatusType Silver;
+    public static com.bigblue.club.types.LoyaltyStatusType valueOf(string arg);
+    public static com.bigblue.club.types.LoyaltyStatusType[] values();
+}
+
+public final class ZoneType
+        extends java.lang.Enum
+{
+    domain {static Domestic, static Transcontinental, static Hawai, static International}
+    public static final readonly com.bigblue.club.types.ZoneType Domestic;
+    public static final readonly com.bigblue.club.types.ZoneType Hawai;
+    public static final readonly com.bigblue.club.types.ZoneType International;
+    public static final readonly com.bigblue.club.types.ZoneType Transcontinental;
+    public static com.bigblue.club.types.ZoneType valueOf(string arg);
+    public static com.bigblue.club.types.ZoneType[] values();
+}
+

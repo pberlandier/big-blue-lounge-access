@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.base:RulePackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.base="http://ilog.rules.studio/model/base.ecore">
+  <name>sort access options</name>
+  <uuid>a25fb9da-3940-41e5-8c9b-9bb33684ef32</uuid>
+</ilog.rules.studio.model.base:RulePackage>

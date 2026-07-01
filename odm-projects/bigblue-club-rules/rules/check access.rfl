@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.ruleflow:RuleFlow xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.ruleflow="http://ilog.rules.studio/model/ruleflow.ecore">
+  <name>check access</name>
+  <uuid>786f1b6a-b567-45a5-bf47-aa13c3b9ae37</uuid>
+  <locale>en_US</locale>
+  <categories>any</categories>
+  <rfModel>
+<Ruleflow xmlns="http://schemas.ilog.com/Rules/7.0/Ruleflow">
+  <Body>
+    <TaskList>
+      <StartTask Identifier="task_0">
+        <Actions Language="bal"><![CDATA[ 
+]]></Actions>
+      </StartTask>
+      <RuleTask ExecutionMode="Fastpath" ExitCriteria="None" Identifier="collect lounge access options" Ordering="Default">
+        <RuleList>
+          <Package Name="collect access options"/>
+        </RuleList>
+      </RuleTask>
+      <RuleTask ExecutionMode="Fastpath" ExitCriteria="None" Identifier="sort access options" Ordering="Default">
+        <FinalActions Language="bal"><![CDATA[set response to the best access of options ; ]]></FinalActions>
+        <RuleList>
+          <Package Name="sort access options"/>
+        </RuleList>
+      </RuleTask>
+      <RuleTask ExecutionMode="Fastpath" ExitCriteria="None" Identifier="initialize customer" Ordering="Default">
+        <RuleList>
+          <Package Name="initialize customer properties"/>
+        </RuleList>
+      </RuleTask>
+      <StopTask Identifier="task_1">
+        <Actions Language="irl"><![CDATA[
+
+]]></Actions>
+      </StopTask>
+    </TaskList>
+    <NodeList>
+      <TaskNode Identifier="node_0" Task="task_0"/>
+      <TaskNode Identifier="node_1" Task="task_1"/>
+      <TaskNode Identifier="node_2" Task="collect lounge access options"/>
+      <TaskNode Identifier="node_4" Task="sort access options"/>
+      <TaskNode Identifier="node_5" Task="initialize customer"/>
+    </NodeList>
+    <TransitionList>
+      <Transition Identifier="transition_0" Source="node_0" Target="node_5"/>
+      <Transition Identifier="transition_1" Source="node_2" Target="node_4"/>
+      <Transition Identifier="transition_3" Source="node_4" Target="node_1"/>
+      <Transition Identifier="transition_4" Source="node_5" Target="node_2"/>
+    </TransitionList>
+  </Body>
+  <Resources>
+    <ResourceSet Locale="en_US">
+      <Data Name="node_2#height">82.80469</Data>
+      <Data Name="node_4#width">102.0</Data>
+      <Data Name="node_1#height">19.0</Data>
+      <Data Name="node_0#height">21.0</Data>
+      <Data Name="node_4#height">68.103516</Data>
+      <Data Name="node_5#name">node_5</Data>
+      <Data Name="node_2#name">node_2</Data>
+      <Data Name="node_5#height">53.402344</Data>
+      <Data Name="node_2#width">102.0</Data>
+      <Data Name="node_0#width">21.0</Data>
+      <Data Name="node_4#x">51.0</Data>
+      <Data Name="node_4#y">341.2588</Data>
+      <Data Name="node_5#x">51.0</Data>
+      <Data Name="node_5#y">97.70117</Data>
+      <Data Name="node_5#width">102.0</Data>
+      <Data Name="node_0#x">51.0</Data>
+      <Data Name="node_0#y">10.5</Data>
+      <Data Name="node_1#x">51.000004</Data>
+      <Data Name="node_1#y">434.81055</Data>
+      <Data Name="node_2#x">51.0</Data>
+      <Data Name="node_2#y">215.80469</Data>
+      <Data Name="node_1#name">node_2</Data>
+      <Data Name="node_4#name">node_4</Data>
+      <Data Name="node_1#width">19.000008</Data>
+      <Data Name="node_0#name">node_0</Data>
+    </ResourceSet>
+  </Resources>
+  <Properties/>
+</Ruleflow>
+</rfModel>
+</ilog.rules.studio.model.ruleflow:RuleFlow>

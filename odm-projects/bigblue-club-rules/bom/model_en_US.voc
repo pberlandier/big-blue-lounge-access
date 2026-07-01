@@ -1,0 +1,84 @@
+# Vocabulary Properties
+com.bigblue.club.types.AccessType.OneTimePass#instance.label = OneTimePass
+com.bigblue.club.types.CabinType.FistClass#instance.label = FistClass
+com.bigblue.club.types.ClubMemberType.BigBlueClubAllAccessMember#instance.label = BigBlueClubAllAccessMember
+com.bigblue.club.types.ClubMemberType.BigBlueClubIndividualMember#instance.label = BigBlueClubIndividualMember
+uuid = b3464067-47cb-47ec-ab7a-604eb0e1c727
+
+# com.bigblue.club.Access
+com.bigblue.club.Access#concept.label = access
+com.bigblue.club.Access.accessType#phrase.action = set the access type of {this} to {access type}
+com.bigblue.club.Access.accessType#phrase.navigation = {access type} of {this}
+com.bigblue.club.Access.numberOfGuests#phrase.action = set the number of guests of {this} to {number of guests}
+com.bigblue.club.Access.numberOfGuests#phrase.navigation = {number of guests} of {this}
+com.bigblue.club.Access.rank#phrase.action = set the rank of {this} to {rank}
+com.bigblue.club.Access.rank#phrase.navigation = {rank} of {this}
+com.bigblue.club.Access.setPartialRank(int,int)#phrase.action = set rank {0} at scale {1} for {this}
+
+# com.bigblue.club.Customer
+com.bigblue.club.Customer#concept.label = customer
+com.bigblue.club.Customer.activeMilitary#phrase.action = make it {active military} that {this} is active military
+com.bigblue.club.Customer.activeMilitary#phrase.navigation = {this} is active military
+com.bigblue.club.Customer.bigBlueBankCreditCardHolder#phrase.action = make it {big blue bank credit card holder} that {this} is big blue bank credit card holder
+com.bigblue.club.Customer.bigBlueBankCreditCardHolder#phrase.navigation = {this} is big blue bank credit card holder
+com.bigblue.club.Customer.clubMember#phrase.action = make it {club member} that {this} is club member
+com.bigblue.club.Customer.clubMember#phrase.navigation = {this} is club member
+com.bigblue.club.Customer.clubMemberType#phrase.action = set the club member type of {this} to {club member type}
+com.bigblue.club.Customer.clubMemberType#phrase.navigation = {club member type} of {this}
+com.bigblue.club.Customer.deepBlueSkyMember#phrase.action = make it {deep blue sky member} that {this} is deep blue sky member
+com.bigblue.club.Customer.deepBlueSkyMember#phrase.navigation = {this} is deep blue sky member
+com.bigblue.club.Customer.status#phrase.action = set the status of {this} to {status}
+com.bigblue.club.Customer.status#phrase.navigation = {status} of {this}
+
+# com.bigblue.club.Itinerary
+com.bigblue.club.Itinerary#concept.label = itinerary
+com.bigblue.club.Itinerary.cabin#phrase.action = set the cabin of {this} to {cabin}
+com.bigblue.club.Itinerary.cabin#phrase.navigation = {cabin} of {this}
+com.bigblue.club.Itinerary.zone#phrase.action = set the zone of {this} to {zone}
+com.bigblue.club.Itinerary.zone#phrase.navigation = {zone} of {this}
+
+# com.bigblue.club.Options
+com.bigblue.club.Options#concept.label = options
+com.bigblue.club.Options.accesses#phrase.action = set the accesses of {this} to {accesse}
+com.bigblue.club.Options.accesses#phrase.navigation = {accesse} of {this}
+com.bigblue.club.Options.addAccess(com.bigblue.club.types.AccessType,int)#phrase.action = add access to {this} where: - the access type is {0}, - the number of guests is {1}
+com.bigblue.club.Options.bestAccess#phrase.navigation = {best access} of {this}
+
+# com.bigblue.club.types.AccessType
+com.bigblue.club.types.AccessType#concept.label = access type
+com.bigblue.club.types.AccessType.BigBlueClubMember#instance.label = BigBlueClubMember
+com.bigblue.club.types.AccessType.DeepBlueSky#instance.label = DeepBlueSky
+com.bigblue.club.types.AccessType.Military#instance.label = Military
+com.bigblue.club.types.AccessType.PremiumCabin#instance.label = PremiumCabin
+
+# com.bigblue.club.types.CabinType
+com.bigblue.club.types.CabinType#concept.label = cabin type
+com.bigblue.club.types.CabinType.BusinessClass#instance.label = BusinessClass
+com.bigblue.club.types.CabinType.Economy#instance.label = Economy
+com.bigblue.club.types.CabinType.FirstClass#instance.label = FirstClass
+
+# com.bigblue.club.types.ClubMemberType
+com.bigblue.club.types.ClubMemberType#concept.label = club member type
+com.bigblue.club.types.ClubMemberType.BigBlueClubPrimeMember#instance.label = BigBlueClubPrimeMember
+com.bigblue.club.types.ClubMemberType.BigBlueClubStandardMember#instance.label = BigBlueClubStandardMember
+
+# com.bigblue.club.types.ItineraryPointType
+com.bigblue.club.types.ItineraryPointType#concept.label = itinerary point type
+com.bigblue.club.types.ItineraryPointType.Arrival#instance.label = Arrival
+com.bigblue.club.types.ItineraryPointType.Connection#instance.label = Connection
+com.bigblue.club.types.ItineraryPointType.Departure#instance.label = Departure
+
+# com.bigblue.club.types.LoyaltyStatusType
+com.bigblue.club.types.LoyaltyStatusType#concept.label = loyalty status type
+com.bigblue.club.types.LoyaltyStatusType.Gold#instance.label = Gold
+com.bigblue.club.types.LoyaltyStatusType.Iridium#instance.label = Iridium
+com.bigblue.club.types.LoyaltyStatusType.None#instance.label = None
+com.bigblue.club.types.LoyaltyStatusType.Platinum#instance.label = Platinum
+com.bigblue.club.types.LoyaltyStatusType.Silver#instance.label = Silver
+
+# com.bigblue.club.types.ZoneType
+com.bigblue.club.types.ZoneType#concept.label = zone type
+com.bigblue.club.types.ZoneType.Domestic#instance.label = Domestic
+com.bigblue.club.types.ZoneType.Hawai#instance.label = Hawai
+com.bigblue.club.types.ZoneType.International#instance.label = International
+com.bigblue.club.types.ZoneType.Transcontinental#instance.label = Transcontinental

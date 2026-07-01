@@ -1,0 +1,13 @@
+bin/
+build/
+!build/bin
+output/
+.settings/
+target/
+workspace/build
+*.log.*
+*.log
+*.syncEntries*
+*.class
+
+

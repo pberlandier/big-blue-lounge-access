@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.base:VariableSet xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.base="http://ilog.rules.studio/model/base.ecore">
+  <name>parameters</name>
+  <uuid>a11b858e-a71f-4bd9-9b1d-6370a559528d</uuid>
+  <variables name="response" type="com.bigblue.club.Access" initialValue="" verbalization="response"/>
+  <variables name="customer" type="com.bigblue.club.Customer" initialValue="" verbalization="customer"/>
+  <variables name="itinerary" type="com.bigblue.club.Itinerary" initialValue="" verbalization="itinerary"/>
+</ilog.rules.studio.model.base:VariableSet>

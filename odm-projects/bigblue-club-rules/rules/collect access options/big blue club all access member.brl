@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>big blue club all access member</name>
+  <uuid>190cb493-ac67-4f3a-9070-808bd8a1d46b</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[if
+	customer is club member and 
+	the club member type of customer is BigBlueClubPrimeMember 
+then
+	add access to options where: 
+		- the access type is BigBlueClubMember , 
+		- the number of guests is 2 ; 
+]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

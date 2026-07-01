@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>active military personnel</name>
+  <uuid>a55928c7-2405-41fd-a520-18b1c7ab9e6e</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[if
+	customer is active military
+then
+	add access to options where: 
+		- the access type is Military  , 
+		- the number of guests is 0 ; 
+	]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>
